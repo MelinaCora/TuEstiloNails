@@ -1,0 +1,56 @@
+/* =========================
+   TRATAMIENTOS PAGE
+   ========================= */
+
+/* Ajuste del título para esta vista */
+.hero h1 {
+  font-size: 26px;
+}
+
+/* CONTENEDOR DE TRATAMIENTOS */
+.tratamientos {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* CARD DE CADA SERVICIO */
+.tratamiento-card {
+  display: flex;
+  flex-direction: column;
+}
+
+/* IMAGEN */
+.tratamiento-card img {
+  width: 100%;
+  border-radius: var(--radius);
+  margin-bottom: 10px;
+  object-fit: cover;
+}
+
+/* TITULO */
+.tratamiento-card h2 {
+  color: var(--color-primary);
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+/* DESCRIPCION */
+.tratamiento-card p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+/* SEPARACION VISUAL ENTRE CARDS */
+.tratamiento-card:not(:last-child) {
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 15px;
+}
+
+/* CONTACTO */
+.form-section {
+  border-top: 1px solid var(--color-border);
+  margin-top: 20px;
+}
